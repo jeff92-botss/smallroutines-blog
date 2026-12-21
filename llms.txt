@@ -1,0 +1,41 @@
+# Small Routines / 小日常 / กิจวัตรเล็ก ๆ
+
+> I write about the small things I do each day. 我写的是自己每天做的小事。 ฉันเขียนเกี่ยวกับสิ่งเล็ก ๆ ที่ทำในแต่ละวัน
+
+Small Routines is a personal blog of short notes about everyday routines, published in English, Simplified Chinese, and Thai. Each page is available in all three languages.
+
+## Pages
+
+- [Home](https://smallroutines.com/en/index.html) ([中文](https://smallroutines.com/zh/index.html), [ไทย](https://smallroutines.com/th/index.html)): I write about the small things I do each day. / 我写的是自己每天做的小事。 / ฉันเขียนเกี่ยวกับสิ่งเล็ก ๆ ที่ทำในแต่ละวัน
+- [About](https://smallroutines.com/en/about.html) ([中文](https://smallroutines.com/zh/about.html), [ไทย](https://smallroutines.com/th/about.html)): I’m from Malaysia. I’ve lived and worked in Thailand for about fifteen years. / 我来自马来西亚，在泰国生活和工作了大约十五年。 / ฉันมาจากมาเลเซีย อยู่และทำงานในไทยมาประมาณสิบห้าปีแล้ว
+- [Privacy](https://smallroutines.com/en/privacy.html) ([中文](https://smallroutines.com/zh/privacy.html), [ไทย](https://smallroutines.com/th/privacy.html)): I don’t use tracking, cookies, or analytics on this site. / 我没有在这个网站上使用追踪工具、Cookie 或访问分析工具。 / ฉันไม่ได้ใช้ระบบติดตาม คุกกี้ หรือเครื่องมือวิเคราะห์การเข้าชมบนเว็บไซต์นี้
+
+## Posts
+
+- [A Cup by the Window](https://smallroutines.com/en/morning-tea.html) · [窗边那杯茶](https://smallroutines.com/zh/morning-tea.html) · [ชาถ้วยหนึ่งริมหน้าต่าง](https://smallroutines.com/th/morning-tea.html): I put the kettle on before I open the window.
+- [After the Lights Come On](https://smallroutines.com/en/walk-home.html) · [楼道灯亮了以后](https://smallroutines.com/zh/walk-home.html) · [หลังไฟทางเดินเปิด](https://smallroutines.com/th/walk-home.html): I leave for my evening walk in Bangkok when the light in the stairwell is already on.
+- [One Line Before I Close the Book](https://smallroutines.com/en/a-few-pages.html) · [合上本子前写一行](https://smallroutines.com/zh/a-few-pages.html) · [หนึ่งบรรทัดก่อนปิดสมุด](https://smallroutines.com/th/a-few-pages.html): I keep a thin notebook in the drawer beside the table.
+- [Ten Minutes at the Desk](https://smallroutines.com/en/desk-notes.html) · [关掉电脑后的十分钟](https://smallroutines.com/zh/desk-notes.html) · [สิบนาทีที่โต๊ะ](https://smallroutines.com/th/desk-notes.html): I clear my desk for ten minutes after I shut the computer.
+- [Rice and Eggs on Sunday](https://smallroutines.com/en/rice-and-egg.html) · [星期天的蛋炒饭](https://smallroutines.com/zh/rice-and-egg.html) · [ข้าวผัดไข่วันอาทิตย์](https://smallroutines.com/th/rice-and-egg.html): On Sundays I often make fried rice with eggs.
+- [Three Slats at the Bus Stop](https://smallroutines.com/en/bus-stop-wait.html) · [站牌下的三条铁板](https://smallroutines.com/zh/bus-stop-wait.html) · [ม้านั่งที่ป้ายรถเมล์](https://smallroutines.com/th/bus-stop-wait.html): The bench at the stop where I wait on the way to work is made of three metal slats.
+- [The Corners of a Towel](https://smallroutines.com/en/folding-laundry.html) · [把毛巾角对齐](https://smallroutines.com/zh/folding-laundry.html) · [มุมผ้าขนหนู](https://smallroutines.com/th/folding-laundry.html): By evening there is a basket of dry washing at the foot of my bed.
+- [A Pot on the Balcony](https://smallroutines.com/en/balcony-plant.html) · [阳台上那盆植物](https://smallroutines.com/zh/balcony-plant.html) · [กระถางตรงระเบียง](https://smallroutines.com/th/balcony-plant.html): I keep one pot on the balcony, in the corner where the railing meets the wall.
+- [The Bowl on the Rack](https://smallroutines.com/en/washing-dishes.html) · [碗倒扣在沥水架上](https://smallroutines.com/zh/washing-dishes.html) · [ชามบนที่คว่ำจาน](https://smallroutines.com/th/washing-dishes.html): After dinner there is a deep bowl and a spoon to wash.
+- [Three Pieces of Fruit](https://smallroutines.com/en/fruit-stall.html) · [在街坊果摊买三个果子](https://smallroutines.com/zh/fruit-stall.html) · [ผลไม้สามลูกจากแผงใกล้บ้าน](https://smallroutines.com/th/fruit-stall.html): The fruit stall near my place is set out along the side of a passage.
+- [The Loose Button](https://smallroutines.com/en/sewing-a-button.html) · [缝回那颗松纽扣](https://smallroutines.com/zh/sewing-a-button.html) · [กระดุมที่หลวม](https://smallroutines.com/th/sewing-a-button.html): A button on the front of my cardigan had begun to hang on a single thread.
+- [Glasses in Their Case](https://smallroutines.com/en/cleaning-glasses.html) · [把老花镜收进盒子](https://smallroutines.com/zh/cleaning-glasses.html) · [เก็บแว่นอ่านหนังสือเข้ากล่อง](https://smallroutines.com/th/cleaning-glasses.html): When I take off my reading glasses, I hold them by the bridge.
+- [A Few Pages on the Train](https://smallroutines.com/en/train-reading.html) · [在车上翻几页](https://smallroutines.com/zh/train-reading.html) · [อ่านหนังสือบนรถไฟ](https://smallroutines.com/th/train-reading.html): I found a seat on the train with enough space beside me to open a paperback without touching the person next to me.
+- [Along the Skirting Board](https://smallroutines.com/en/sweeping-the-floor.html) · [星期六扫小屋](https://smallroutines.com/zh/sweeping-the-floor.html) · [กวาดห้องวันเสาร์](https://smallroutines.com/th/sweeping-the-floor.html): On Saturday I sweep the small room while the thin curtain is still drawn.
+- [The Umbrella Stand](https://smallroutines.com/en/umbrella-by-the-door.html) · [雨天门边的伞筒](https://smallroutines.com/zh/umbrella-by-the-door.html) · [ที่เสียบร่มข้างประตู](https://smallroutines.com/th/umbrella-by-the-door.html): It was still raining when I came in that afternoon.
+- [A Short Call to Malaysia](https://smallroutines.com/en/phone-call-home.html) · [给马来西亚家里打个电话](https://smallroutines.com/zh/phone-call-home.html) · [โทรกลับบ้านที่มาเลเซีย](https://smallroutines.com/th/phone-call-home.html): I called home to Malaysia in the early evening.
+- [Toes Toward the Door](https://smallroutines.com/en/shoe-shelf.html) · [鞋尖朝着门](https://smallroutines.com/zh/shoe-shelf.html) · [เรียงรองเท้าให้หันออก](https://smallroutines.com/th/shoe-shelf.html): The lowest shelf by my door holds three pairs of shoes.
+- [One Shirt for Tomorrow](https://smallroutines.com/en/ironing-a-shirt.html) · [熨一件明天穿的衬衫](https://smallroutines.com/zh/ironing-a-shirt.html) · [รีดเสื้อไว้ใส่พรุ่งนี้](https://smallroutines.com/th/ironing-a-shirt.html): I took one shirt out to iron for the next day.
+- [The Bag for the Morning](https://smallroutines.com/en/packing-a-bag.html) · [晚上先把背包装好](https://smallroutines.com/zh/packing-a-bag.html) · [จัดเป้ไว้ตอนเย็น](https://smallroutines.com/th/packing-a-bag.html): In the evening I put my backpack on the floor with the straps against my shins.
+- [The Lift Takes Its Time](https://smallroutines.com/en/waiting-for-the-lift.html) · [在大堂等电梯](https://smallroutines.com/zh/waiting-for-the-lift.html) · [รอลิฟต์ตรงโถง](https://smallroutines.com/th/waiting-for-the-lift.html): The lift button in the lobby has a little clear rim that lights up when I press it.
+
+## Feeds and files
+
+- [RSS feed (English)](https://smallroutines.com/en/rss.xml)
+- [RSS feed (简体中文)](https://smallroutines.com/zh/rss.xml)
+- [RSS feed (ไทย)](https://smallroutines.com/th/rss.xml)
+- [Sitemap](https://smallroutines.com/sitemap.xml)
