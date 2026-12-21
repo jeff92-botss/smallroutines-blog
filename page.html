@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="$language">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+$alternates
+  <meta property="og:site_name" content="$site_name">
+  <meta property="og:title" content="$og_title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:type" content="$og_type">
+  <meta property="og:locale" content="$og_locale">
+$og_alternates
+  <link rel="stylesheet" href="$root/style.css">
+  <link rel="alternate" type="application/rss+xml" title="$feed_title" href="rss.xml">
+  <script type="application/ld+json">
+$jsonld
+  </script>
+</head>
+<body class="lang-$language">
+  <header>
+    <a href="index.html">$brand</a>
+    $languages
+  </header>
+  <main>
+    $content
+  </main>
+  <footer>
+    $footer
+  </footer>
+</body>
+</html>
